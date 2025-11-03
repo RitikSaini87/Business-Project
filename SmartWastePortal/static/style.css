@@ -1,0 +1,155 @@
+/* === Global Styles === */
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  background: linear-gradient(135deg, #eaf7ea, #f4f4f9);
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* === Navbar === */
+.navbar {
+  background: linear-gradient(90deg, #1e7c1e, #2eb82e);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.navbar h2 {
+  font-weight: 700;
+  font-size: 22px;
+}
+
+.nav-links a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #d0ffd0;
+}
+
+/* === Content Container === */
+.content {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* === Form Container === */
+.form-card {
+  background: white;
+  width: 90%;
+  max-width: 420px;
+  margin: 50px auto;
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.form-card:hover {
+  transform: translateY(-4px);
+}
+
+.form-card h3 {
+  color: #228b22;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.form-card input {
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-card input:focus {
+  border-color: #228b22;
+  box-shadow: 0 0 6px rgba(34, 139, 34, 0.3);
+  outline: none;
+}
+
+button {
+  padding: 12px 25px;
+  background-color: #228b22;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #1b6e1b;
+  transform: scale(1.05);
+}
+
+a {
+  color: #228b22;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* === Dashboard Cards === */
+.dashboard-title {
+  color: #228b22;
+  font-weight: 700;
+  font-size: 28px;
+  margin-top: 30px;
+}
+
+.dashboard-subtitle {
+  color: #555;
+  font-size: 16px;
+  margin-bottom: 40px;
+}
+
+.dashboard-container {
+  background: #ffffff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border-radius: 16px;
+  padding: 20px;
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto 40px auto;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dashboard-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+iframe {
+  width: 100%;
+  height: 700px;
+  border: none;
+  border-radius: 10px;
+}
+
+/* === Footer === */
+.footer {
+  background-color: #228b22;
+  color: white;
+  padding: 12px;
+  text-align: center;
+  font-size: 14px;
+  margin-top: 40px;
+}

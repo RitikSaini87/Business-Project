@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2 class="dashboard-title">Welcome, {{ user.name }} ({{ user.city }})</h2>
+<p class="dashboard-subtitle">Below is your Smart Waste Analytics Dashboard</p>
+
+<!-- Dashboard 1 -->
+<div class="dashboard-container">
+  <h3>📊 Waste Overview Dashboard</h3>
+  <iframe 
+    src="https://public.tableau.com/views/Book2_17621156251850/Dashboard1?:showVizHome=no&:embed=true"
+    allowfullscreen>
+  </iframe>
+</div>
+
+<!-- Dashboard 2 -->
+<div class="dashboard-container">
+  <h3>🏙️ City-Wise Waste Analytics</h3>
+  <iframe 
+    src="https://public.tableau.com/views/Book2_17621156251850/Dashboard2?:showVizHome=no&:embed=true"
+    allowfullscreen>
+  </iframe>
+</div>
+
+<!-- Dashboard 3 -->
+<div class="dashboard-container">
+  <h3>♻️ Recycling & Segregation Insights</h3>
+  <iframe 
+    src="https://public.tableau.com/views/Book2_17621156251850/Dashboard3?:showVizHome=no&:embed=true"
+    allowfullscreen>
+  </iframe>
+</div>
+
+<!-- Dashboard 4 -->
+<div class="dashboard-container">
+  <h3>🚛 Waste Collection Trends</h3>
+  <iframe 
+    src="https://public.tableau.com/views/Book2_17621156251850/Dashboard4?:showVizHome=no&:embed=true"
+    allowfullscreen>
+  </iframe>
+</div>
+
+{% endblock %}
